@@ -1,5 +1,35 @@
 # Changelog
 
+## v1.0.3 NF
+### **KC IS NOW PORTED TO NEOFORGE**
+Third Feature Update For 1.1.0
+
+### Unobtainable In Survival
+- **Adds The Firestaff**
+- **New Enchantment - Rapidfire (levels 1 & 2)**
+- **Adds The Ruby Bow**
+- **Adds The Ruby Arrow (currently named rubyarrowitem)**
+
+### Notes:
+- The Rapid Fire Enchantment Is Only Available For The Firestaff
+- **This Release is NOT INTENDED FOR SURVIVAL USE** if you want to use this mod in survival, use older versions or and/or wait for 1.1.0
+- This Mod Requires Geckolib Due To New Item Animations In The Mod.
+- The New Neoforge Port Is Just A Port, Not A New Modloader For This Mod. New Versions Will Still Be Released With FML But We Expanded Our Compatibility With Other Mods By Porting KC to NeoForge! We May Eventually Switch To Neoforge In The Future But For Now, Its Just A Second Modloader Version Of KC.
+
+## v1.0.3
+Third Feature Update For 1.1.0
+
+### Unobtainable In Survival
+- **Adds The Firestaff**
+- **New Enchantment - Rapidfire (levels 1 & 2)**
+- **Adds The Ruby Bow**
+- **Adds The Ruby Arrow (currently named rubyarrowitem)**
+
+### Notes:
+- The Rapid Fire Enchantment Is Only Available For The Firestaff
+- **This Release is NOT INTENDED FOR SURVIVAL USE** if you want to use this mod in survival, use older versions or and/or wait for 1.1.0
+- This Mod Requires Geckolib Due To New Item Animations In The Mod.
+
 ## v1.0.2
 Feature Update #2 Leading Up To 1.1.0
 
